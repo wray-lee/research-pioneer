@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 490" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="100%" height="100%">
   <defs>
     <pattern id="dot-grid" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="10" cy="10" r="0.8" fill="#27272a" />
@@ -23,8 +23,8 @@
   </style>
 
   <!-- Canvas -->
-  <rect width="900" height="490" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1" />
-  <rect x="1" y="1" width="898" height="488" rx="11" fill="url(#dot-grid)" opacity="0.65" />
+  <rect width="900" height="500" rx="12" fill="#09090b" stroke="#27272a" stroke-width="1" />
+  <rect x="1" y="1" width="898" height="498" rx="11" fill="url(#dot-grid)" opacity="0.65" />
 
   <!-- Top Header -->
   <text x="36" y="34" class="mono kicker">RESEARCH-PIONEER · RESIDUAL PROBING &amp; ABLATION ARCHITECTURE</text>
@@ -33,42 +33,42 @@
   <!-- ==================== ROW 1: INPUT & FROZEN BASELINE ==================== -->
   <!-- Dataset & Split -->
   <g transform="translate(36, 62)">
-    <rect width="340" height="86" rx="8" fill="#141418" stroke="#27272a" stroke-width="1" />
+    <rect width="380" height="92" rx="8" fill="#141418" stroke="#27272a" stroke-width="1" />
     <g transform="translate(16, 15)" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
       <rect x="1.5" y="2" width="12" height="11" rx="2" />
       <path d="M1.5 6h12M6 6v7" />
     </g>
-    <text x="38" y="26" class="sans h2">Dataset &amp; Exploratory Question</text>
-    <rect x="234" y="13" width="92" height="20" rx="4" fill="#09090b" stroke="#27272a" stroke-width="1" />
-    <circle cx="245" cy="23" r="2.8" fill="#f87171" />
-    <text x="286" y="27" class="mono tag" fill="#d4d4d8" text-anchor="middle">test locked</text>
-    <text x="16" y="50" class="sans body">Grouped CV split by independence unit (subject, site, batch)</text>
-    <text x="16" y="68" class="sans body" fill="#71717a">Held-out test split remains strictly closed for entire pass</text>
+    <text x="38" y="26" class="sans h2">Dataset &amp; Question</text>
+    <rect x="274" y="13" width="92" height="20" rx="4" fill="#09090b" stroke="#27272a" stroke-width="1" />
+    <circle cx="285" cy="23" r="2.8" fill="#f87171" />
+    <text x="326" y="27" class="mono tag" fill="#d4d4d8" text-anchor="middle">test locked</text>
+    <text x="16" y="52" class="sans body">Grouped CV split by independence unit</text>
+    <text x="16" y="70" class="sans body" fill="#71717a">Subject, site, or batch · held-out split stays closed</text>
   </g>
 
   <!-- Arrow: Dataset -> Baseline -->
-  <line x1="376" y1="105" x2="424" y2="105" stroke="#52525b" stroke-width="1.4" marker-end="url(#arrow-muted)" />
+  <line x1="416" y1="108" x2="454" y2="108" stroke="#52525b" stroke-width="1.4" marker-end="url(#arrow-muted)" />
 
   <!-- Frozen Null Baseline -->
-  <g transform="translate(428, 62)">
-    <rect width="436" height="86" rx="8" fill="#141418" stroke="#27272a" stroke-width="1" />
-    <rect x="0" y="12" width="2.5" height="62" rx="1.25" fill="#38bdf8" />
+  <g transform="translate(458, 62)">
+    <rect width="406" height="92" rx="8" fill="#141418" stroke="#27272a" stroke-width="1" />
+    <rect x="0" y="12" width="2.5" height="68" rx="1.25" fill="#38bdf8" />
     <text x="18" y="26" class="sans h2">Frozen Null Baseline</text>
-    <rect x="304" y="13" width="118" height="20" rx="4" fill="#09090b" stroke="#27272a" stroke-width="1" />
-    <text x="363" y="27" class="mono tag" fill="#38bdf8" text-anchor="middle">f = 0 check &lt; 1e-4</text>
-    <text x="18" y="50" class="sans body">Strongest model omitting target effect (no interaction / history)</text>
-    <text x="18" y="68" class="sans body" fill="#71717a">Per-fold predictions frozen · Nonparametric subgroup residuals</text>
+    <rect x="274" y="13" width="118" height="20" rx="4" fill="#09090b" stroke="#27272a" stroke-width="1" />
+    <text x="333" y="27" class="mono tag" fill="#38bdf8" text-anchor="middle">f = 0 check &lt; 1e-4</text>
+    <text x="18" y="52" class="sans body">Strongest model omitting target effect</text>
+    <text x="18" y="70" class="sans body" fill="#71717a">Per-fold predictions frozen · subgroup residuals</text>
   </g>
 
   <!-- Connector down to Probe Engine -->
-  <line x1="646" y1="148" x2="646" y2="168" stroke="#3f3f46" stroke-width="1.25" />
-  <line x1="450" y1="168" x2="646" y2="168" stroke="#3f3f46" stroke-width="1.25" />
-  <line x1="450" y1="168" x2="450" y2="188" stroke="#818cf8" stroke-width="1.4" marker-end="url(#arrow-accent)" />
+  <line x1="661" y1="154" x2="661" y2="174" stroke="#3f3f46" stroke-width="1.25" />
+  <line x1="450" y1="174" x2="661" y2="174" stroke="#3f3f46" stroke-width="1.25" />
+  <line x1="450" y1="174" x2="450" y2="194" stroke="#818cf8" stroke-width="1.4" marker-end="url(#arrow-accent)" />
 
   <!-- ==================== ROW 2: RESIDUAL PROBE + CONTROL GATES ==================== -->
-  <g transform="translate(36, 192)">
-    <rect width="828" height="126" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="1" />
-    <rect x="0" y="12" width="2.5" height="102" rx="1.25" fill="#818cf8" />
+  <g transform="translate(36, 198)">
+    <rect width="828" height="136" rx="10" fill="#18181b" stroke="#3f3f46" stroke-width="1" />
+    <rect x="0" y="12" width="2.5" height="112" rx="1.25" fill="#818cf8" />
 
     <!-- Center Probe Header -->
     <g transform="translate(22, 18)" fill="none" stroke="#818cf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -76,62 +76,64 @@
       <path d="M12 12l3.5 3.5" />
     </g>
     <text x="46" y="30" class="sans h1">Flexible Residual Probe</text>
-    <text x="224" y="30" class="mono code" fill="#a1a1aa">baseline * exp(f)  or  baseline + f   (f zero-initialized)</text>
+    <text x="232" y="30" class="mono code" fill="#a1a1aa">baseline * exp(f)  or  baseline + f</text>
 
-    <rect x="652" y="14" width="160" height="22" rx="4" fill="#09090b" stroke="#27272a" stroke-width="1" />
-    <text x="732" y="29" class="mono tag" fill="#d4d4d8" text-anchor="middle">pointers, not explanations</text>
+    <rect x="640" y="14" width="172" height="22" rx="4" fill="#09090b" stroke="#27272a" stroke-width="1" />
+    <text x="726" y="29" class="mono tag" fill="#d4d4d8" text-anchor="middle">pointers, not explanations</text>
 
     <!-- Two Control Class Sub-cards -->
     <g transform="translate(20, 48)">
-      <rect width="386" height="62" rx="6" fill="#111114" stroke="#27272a" stroke-width="1" />
+      <rect width="386" height="72" rx="6" fill="#111114" stroke="#27272a" stroke-width="1" />
       <circle cx="14" cy="20" r="3" fill="#34d399" />
       <text x="24" y="24" class="sans h2">Negative &amp; Leak Controls</text>
-      <text x="14" y="44" class="sans body">Must beat within-group shuffled inputs &amp; survive boundary perturbations</text>
+      <text x="14" y="44" class="sans body">Must beat within-group shuffled inputs</text>
+      <text x="14" y="60" class="sans body" fill="#71717a">Must survive tiny boundary leak checks</text>
     </g>
 
     <g transform="translate(422, 48)">
-      <rect width="386" height="62" rx="6" fill="#111114" stroke="#27272a" stroke-width="1" />
+      <rect width="386" height="72" rx="6" fill="#111114" stroke="#27272a" stroke-width="1" />
       <circle cx="14" cy="20" r="3" fill="#fbbf24" />
       <text x="24" y="24" class="sans h2">Attribution &amp; Positive Controls</text>
-      <text x="14" y="44" class="sans body">Group/index baselines · structure perturbations · synthetic positive check</text>
+      <text x="14" y="44" class="sans body">Group/index offsets &amp; structural perturbations</text>
+      <text x="14" y="60" class="sans body" fill="#71717a">Synthetic positive check before declaring null</text>
     </g>
   </g>
 
   <!-- Diverging Connectors to Row 3 -->
-  <line x1="450" y1="318" x2="450" y2="338" stroke="#52525b" stroke-width="1.25" />
-  <line x1="168" y1="338" x2="732" y2="338" stroke="#3f3f46" stroke-width="1.25" />
-  <line x1="168" y1="338" x2="168" y2="358" stroke="#52525b" stroke-width="1.25" marker-end="url(#arrow-muted)" />
-  <line x1="450" y1="338" x2="450" y2="358" stroke="#52525b" stroke-width="1.25" marker-end="url(#arrow-muted)" />
-  <line x1="732" y1="338" x2="732" y2="358" stroke="#52525b" stroke-width="1.25" marker-end="url(#arrow-muted)" />
+  <line x1="450" y1="334" x2="450" y2="352" stroke="#52525b" stroke-width="1.25" />
+  <line x1="168" y1="352" x2="732" y2="352" stroke="#3f3f46" stroke-width="1.25" />
+  <line x1="168" y1="352" x2="168" y2="370" stroke="#52525b" stroke-width="1.25" marker-end="url(#arrow-muted)" />
+  <line x1="450" y1="352" x2="450" y2="370" stroke="#52525b" stroke-width="1.25" marker-end="url(#arrow-muted)" />
+  <line x1="732" y1="352" x2="732" y2="370" stroke="#52525b" stroke-width="1.25" marker-end="url(#arrow-muted)" />
 
   <!-- ==================== ROW 3: DISTILLATION & OUTPUTS ==================== -->
   <!-- 1. Ladder Ablation -->
-  <g transform="translate(36, 362)">
+  <g transform="translate(36, 374)">
     <rect width="264" height="90" rx="8" fill="#141418" stroke="#27272a" stroke-width="1" />
     <text x="16" y="24" class="mono kicker" fill="#34d399">DISTILLATION</text>
     <text x="16" y="44" class="sans h2">Minimal 1-Equation Model</text>
-    <text x="16" y="63" class="sans body">Strip capacity rung by rung until CV drops;</text>
+    <text x="16" y="63" class="sans body">Ablate rungs until CV gain drops;</text>
     <text x="16" y="78" class="sans body" fill="#71717a">unit CI overlaps probe score</text>
   </g>
 
   <!-- 2. Confounds -->
-  <g transform="translate(318, 362)">
+  <g transform="translate(318, 374)">
     <rect width="264" height="90" rx="8" fill="#141418" stroke="#27272a" stroke-width="1" />
-    <text x="16" y="24" class="mono kicker" fill="#fbbf24">COLINEARITY</text>
+    <text x="16" y="24" class="mono kicker" fill="#fbbf24">COLLINEARITY</text>
     <text x="16" y="44" class="sans h2">Confound Inventory</text>
-    <text x="16" y="63" class="sans body">Cohort, session, date, batch, instrument</text>
-    <text x="16" y="78" class="sans body" fill="#71717a">Names rivals the data cannot separate</text>
+    <text x="16" y="63" class="sans body">Cohort, session, date, batch, device</text>
+    <text x="16" y="78" class="sans body" fill="#71717a">Names rivals probe cannot separate</text>
   </g>
 
   <!-- 3. Decider & Shortlist -->
-  <g transform="translate(600, 362)">
+  <g transform="translate(600, 374)">
     <rect width="264" height="90" rx="8" fill="#141418" stroke="#27272a" stroke-width="1" />
     <text x="16" y="24" class="mono kicker" fill="#818cf8">FALSIFICATION</text>
     <text x="16" y="44" class="sans h2">Decider &amp; Ranked Shortlist</text>
-    <text x="16" y="63" class="sans body">Concrete test separating candidate vs rival</text>
-    <text x="16" y="78" class="sans body" fill="#71717a">Quantitative rival predictions + full log</text>
+    <text x="16" y="63" class="sans body">Concrete falsifying observation</text>
+    <text x="16" y="78" class="sans body" fill="#71717a">Rival predictions + full denominator</text>
   </g>
 
   <!-- Footer -->
-  <text x="450" y="474" class="mono kicker" text-anchor="middle">SPEED OVER POLISH · CLOSED TEST SPLIT · HONEST DENOMINATOR · CONVERGENCE BEFORE SCORES</text>
+  <text x="450" y="484" class="mono kicker" text-anchor="middle">SPEED OVER POLISH · CLOSED TEST SPLIT · HONEST DENOMINATOR · CONVERGENCE BEFORE SCORES</text>
 </svg>

@@ -1,0 +1,22 @@
+{
+  "name": "research-pioneer",
+  "version": "1.0.0",
+  "description": "Fast exploratory residual-probing skill that turns datasets and questions into ranked, one-equation candidate effects",
+  "bin": {
+    "research-pioneer": "./install.js"
+  },
+  "scripts": {
+    "build": "tsc"
+  },
+  "files": [
+    "install.js",
+    "install.ts",
+    "tsconfig.json",
+    "SKILL.md"
+  ],
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.3"
+  },
+  "license": "MIT"
+}
